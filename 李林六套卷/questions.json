@@ -1203,7 +1203,7 @@
             "A": "$\\int_{0}^{+\\infty}\\frac{\\mathrm{e}^{\\frac{1}{x}}}{\\dot{x}^{4}}\\mathrm{d}x$",
             "B": "$\\int_{0}^{\\frac{\\pi}{2}}\\frac{1-\\cos x}{x^{3}}\\mathrm{d}x$",
             "C": "$\\int_{-\\infty}^{0}\\frac{\\mathrm{e}^{\\frac{1}{x}}}{x^{2}+\\sin^{2}x}\\mathrm{d}x$",
-            "D": "$\\int_{0}^{+\\infty}\\frac{\\mathrm{e}^{\\frac{1}{x}}}{x^{2}+\\sin^{2}x}\\mathrm{d}x$\n\n2021考研数字冲刺预测6套卷(数字二)"
+            "D": "$\\int_{0}^{+\\infty}\\frac{\\mathrm{e}^{\\frac{1}{x}}}{x^{2}+\\sin^{2}x}\\mathrm{d}x$"
           },
           "sub_questions": null,
           "page": 12,
