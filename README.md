@@ -131,7 +131,7 @@ python scripts/quality_check.py --book 大学深埋
    ```
    如需静态部署，再运行 `python scripts/generate_viewer.py --bank 新题库`。
 6. 更新 `index.html` 首页中的书卡片
-7. 更新 `stats.js`（由 `generate_data_js.py --bank all` 自动生成）
+7. 更新 `stats.js`（由 `generate_data_js.py` 自动生成；同一命令会把首页的 `stats.js?v=<内容哈希>` 戳一起刷新，不要手改成裸 `stats.js`，否则浏览器会沿旧统计显示“数据加载失败”）
 
 李永乐六套卷的重建入口为 `scripts/build_liyongle6.py`，行框缓存由通用 `exam-paper-bank-intake/scripts/ocr_layout.py` 生成。答案源 PDF 缺印刷第 18–19 页，模拟三第 4–9 题无答案图，第 10 题仅有续页解析；这 7 题会由 `enhanced_quality_audit.py` 标记为 `answer_incomplete`，不能用其他题答案补齐。
 
