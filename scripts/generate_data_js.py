@@ -251,6 +251,23 @@ def write_stats_js(stats: dict):
     stats_js = ROOT / "stats.js"
     write_text_atomic(stats_js, "\n".join(lines))
     print(f"Generated {stats_js}")
+    stamp_stats_js(stats_js)
+
+
+STATS_STAMP_RE = re.compile(r'src="stats\.js(?:\?v=[0-9a-f]+)?"')
+
+
+def stamp_stats_js(stats_js: Path):
+    """首页引用 stats.js 时带上内容哈希，否则新册加入后旧缓存会一直显示“数据加载失败”。"""
+    index = ROOT / "index.html"
+    if not index.is_file():
+        return
+    digest = hashlib.sha256(stats_js.read_bytes()).hexdigest()[:8]
+    text = index.read_text(encoding="utf-8")
+    updated = STATS_STAMP_RE.sub(f'src="stats.js?v={digest}"', text)
+    if updated != text:
+        write_text_atomic(index, updated)
+        print(f"stamped stats.js?v={digest} in {index}")
 
 
 def main():
