@@ -50,7 +50,7 @@ MODEL_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 LEDGER_PATH = BANK_ROOT / "quality-ledger.json"
 CONFIG_PATH = SCRIPT_DIR / "quality_pipeline_config.json"
 
-BOOKS = ("660题", "880题", "1000题", "大学深埋", "李永乐六套卷", "李林六套卷", "历年真题")
+BOOKS = ("660题", "880题", "1000题", "大学深埋", "李永乐六套卷", "张宇四套卷", "李林六套卷", "历年真题")
 
 # ── 状态常量 ──────────────────────────────────────────
 STATUS_PENDING = "pending"
@@ -223,6 +223,7 @@ def get_pdf_path(q: dict) -> Path | None:
         "1000题": "27张宇1000题数二-试题册.pdf",
         "大学深埋": "27大雪深埋强化讲义书（扫描版）.pdf",
         "李永乐六套卷": "李永乐六套卷（数二）.pdf",
+        "张宇四套卷": "张宇四套卷（数二）.pdf",
         "李林六套卷": "李林六套卷（数二）.pdf",
     }
     if book == "历年真题":

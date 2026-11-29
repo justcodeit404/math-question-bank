@@ -15,7 +15,7 @@ from quality_check import check_question
 ROOT = Path(__file__).resolve().parent.parent
 REPO_ROOT = ROOT.parent.parent
 REPORT_DIR = REPO_ROOT / "temp" / "math-quality"
-BOOKS = ("660题", "880题", "1000题", "大学深埋", "李永乐六套卷", "李林六套卷", "历年真题")
+BOOKS = ("660题", "880题", "1000题", "大学深埋", "李永乐六套卷", "张宇四套卷", "李林六套卷", "历年真题")
 ALLOWED_TYPES = {"选择题", "填空题", "计算题", "证明题", "解答题"}
 
 

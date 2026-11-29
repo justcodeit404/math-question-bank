@@ -35,6 +35,7 @@ QUESTION_PDFS: dict[str, str] = {
     "university-gaosh": "27大雪深埋强化讲义书（扫描版）.pdf",
     "university-linear": "【横版】27ep线代讲义例题做题本.pdf",
     "liyongle6": "李永乐六套卷（数二）.pdf",
+    "zhangyu4": "张宇四套卷（数二）.pdf",
     "linliu6": "李林六套卷（数二）.pdf",
 }
 
@@ -52,6 +53,7 @@ ANSWER_PDFS: dict[str, str] = {
     "1000": "27张宇1000题数二-解析册.pdf",
     "university": "27大雪深埋强化讲义书（扫描版）.pdf",
     "liyongle6": "李永乐六套卷（数二）答案解析.pdf",
+    "zhangyu4": "张宇四套卷（数二）解析.pdf",
     "linliu6": "李林六套卷（数二）解析.pdf",
 }
 for _y in range(2010, 2027):
@@ -81,6 +83,8 @@ def _book_key(question: dict[str, Any]) -> str:
         return "university-linear" if chapter.startswith("线代") else "university-gaosh"
     if book == "李永乐六套卷":
         return "liyongle6"
+    if book == "张宇四套卷":
+        return "zhangyu4"
     if book == "李林六套卷":
         return "linliu6"
     if book == "历年真题":
@@ -112,7 +116,7 @@ def resolve_answer_pdf(question: dict[str, Any]) -> PdfRef | None:
     if key.startswith("zhenti-"):
         answer_key = key
     else:
-        answer_key = key if key in {"660-gaosh", "660-linear", "liyongle6", "linliu6"} else (
+        answer_key = key if key in {"660-gaosh", "660-linear", "liyongle6", "zhangyu4", "linliu6"} else (
             "880" if key.startswith("880-") else "1000" if key == "1000" else "university"
         )
     return PdfRef(PDF_ROOT / ANSWER_PDFS[answer_key], 0, "answer")

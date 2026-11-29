@@ -50,6 +50,11 @@ BANK_CONFIG = {
         "questions": ROOT / "李永乐六套卷" / "questions.json",
         "data_js": ROOT / "李永乐六套卷" / "math-bank" / "data.js",
     },
+    "张宇四套卷": {
+        "name": "张宇四套卷",
+        "questions": ROOT / "张宇四套卷" / "questions.json",
+        "data_js": ROOT / "张宇四套卷" / "math-bank" / "data.js",
+    },
     "李林六套卷": {
         "name": "李林六套卷",
         "questions": ROOT / "李林六套卷" / "questions.json",

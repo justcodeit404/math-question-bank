@@ -51,6 +51,10 @@ Windows 用户也可以直接双击：
 │   └── math-bank/
 │       ├── data.js                 # 题库数据（由脚本生成）
 │       └── images/                 # 题目/答案图片
+├── 张宇四套卷/                      # 《2027张宇考研数学预测四套卷·数学二》（88 题）
+│   └── math-bank/
+│       ├── data.js                 # 题库数据（由脚本生成）
+│       └── answer_crops/           # 逐题答案裁图
 ├── 历年真题/                        # 数学二历年真题（2010–2026，17 套；2022 年 6 题原书缺解析，由 AI 解答补齐）
 │   └── math-bank/
 ├── templates/
@@ -130,6 +134,8 @@ python scripts/quality_check.py --book 大学深埋
 7. 更新 `stats.js`（由 `generate_data_js.py --bank all` 自动生成）
 
 李永乐六套卷的重建入口为 `scripts/build_liyongle6.py`，行框缓存由通用 `exam-paper-bank-intake/scripts/ocr_layout.py` 生成。答案源 PDF 缺印刷第 18–19 页，模拟三第 4–9 题无答案图，第 10 题仅有续页解析；这 7 题会由 `enhanced_quality_audit.py` 标记为 `answer_incomplete`，不能用其他题答案补齐。
+
+张宇四套卷的重建入口为 `scripts/build_zhangyu4.py`：题面来自 `tools/ocr_gpu.py` 逐页 OCR，答案裁图用 `exam-paper-bank-intake/scripts/ocr_layout.py` 行框。解析册套标题写作「数学（二）预测卷（三）试题答案及评分参考」而不是「第三套」，标题定位和裁图截断都按这个写法；第三套第 14 题的「答 应填」行被行框识别成乱码，脚本按预期纵坐标回填（`MARKER_OVERRIDES`），重跑行框后若该页版式变化会直接报错，不会静默裁错。
 
 李林六套卷的重建入口为 `scripts/build_linliu6.py`，答案行框由通用 `exam-paper-bank-intake/scripts/ocr_layout.py` 生成。原书每套 5 页，解析套标题页不按固定页距排列；第 37 页同时含第三套尾题和第四套开头，生成脚本会按标题坐标截断，不能按“每套 12 页”硬编码。
 

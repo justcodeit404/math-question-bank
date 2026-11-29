@@ -27,6 +27,7 @@ BANK_CONFIG = {
     '1000': {'name': '1000题', 'questions': ROOT / '1000题' / 'questions.json'},
     '大学深埋': {'name': '大学深埋', 'questions': ROOT / '大学深埋' / 'questions.json'},
     '李永乐六套卷': {'name': '李永乐六套卷', 'questions': ROOT / '李永乐六套卷' / 'questions.json'},
+    '张宇四套卷': {'name': '张宇四套卷', 'questions': ROOT / '张宇四套卷' / 'questions.json'},
     '李林六套卷': {'name': '李林六套卷', 'questions': ROOT / '李林六套卷' / 'questions.json'},
     '历年真题': {'name': '历年真题', 'questions': ROOT / '历年真题' / 'questions.json'},
 }

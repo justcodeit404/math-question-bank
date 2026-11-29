@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "source_sha256": "882c273f207cce0d8cb7849a0a831640828270c8df2e6fa8cfe98daa5dc83646",
+  "source_uids": [],
+  "summary": {
+    "total_questions": 88,
+    "verified": 88,
+    "held": 0,
+    "verification_rate": 1.0,
+    "global_issues": 0
+  }
+}

@@ -43,6 +43,14 @@ def test_linliu6_uses_its_own_pdfs():
     assert answer is not None and answer.path.name == "李林六套卷（数二）解析.pdf"
 
 
+def test_zhangyu4_uses_its_own_pdfs():
+    question = {"_book": "张宇四套卷", "uid": "张宇四套卷-第一套-1", "page": 2}
+    ref = resolve_question_pdf(question)
+    assert ref is not None and ref.path.name == "张宇四套卷（数二）.pdf"
+    answer = resolve_answer_pdf(question)
+    assert answer is not None and answer.path.name == "张宇四套卷（数二）解析.pdf"
+
+
 def test_mapping_reports_missing_pdf_without_throwing(monkeypatch):
     monkeypatch.setattr("source_mapping.PDF_ROOT", Path("definitely-missing-pdf-root"))
     errors = validate_mapping([{"_book": "1000题", "uid": "1000-1", "page": 1}])
