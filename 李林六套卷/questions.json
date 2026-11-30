@@ -1584,7 +1584,7 @@
           "id": "1",
           "qnum": 1,
           "type": "选择题",
-          "content": "设常数 $a, b$ 使得 $\\lim_{x \\to +\\infty} (x \\arctan x - ax - b) = 0$，则（ ）.",
+          "content": "设常数 $a, b$ 使得 $\\lim\\limits_{x \\to +\\infty} (x \\arctan x - ax - b) = 0$，则（ ）.",
           "options": {
             "A": "$a = \\pi, b = 1$",
             "B": "$a = \\frac{\\pi}{2}, b = -1$",
