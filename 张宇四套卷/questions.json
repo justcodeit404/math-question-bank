@@ -43,7 +43,7 @@
           "id": "2",
           "qnum": 2,
           "type": "选择题",
-          "content": "设函数 $ f(x) $ 在 $[0,1]$ 上连续，且 $\\int_{0}^{1} f(x) \\, dx = a$，则 $\\lim_{n \\to \\infty} \\sum_{i=1}^{n} \\sum_{j=i}^{n} f\\left(\\frac{i}{n}\\right) f\\left(\\frac{j}{n}\\right) \\frac{1}{2n^2} =$",
+          "content": "设函数 $ f(x) $ 在 $[0,1]$ 上连续，且 $\\int_{0}^{1} f(x) \\, dx = a$，则 $\\lim\\limits_{n \\to \\infty} \\sum_{i=1}^{n} \\sum_{j=i}^{n} f\\left(\\frac{i}{n}\\right) f\\left(\\frac{j}{n}\\right) \\frac{1}{2n^2} =$",
           "options": {
             "A": "$\\frac{a^2}{8}$.",
             "B": "$\\frac{a^2}{4}$.",
@@ -563,7 +563,7 @@
           "id": "2",
           "qnum": 2,
           "type": "选择题",
-          "content": "$\\lim_{n\\to \\infty}\\sum_{j = 1}^{2n}\\sum_{i = \\frac{j}{2}}^{j}\\frac{i^2 + j^2 - ni}{n^2}\\cdot \\frac{1}{n^2} =$",
+          "content": "$\\lim\\limits_{n\\to \\infty}\\sum_{j = 1}^{2n}\\sum_{i = \\frac{j}{2}}^{j}\\frac{i^2 + j^2 - ni}{n^2}\\cdot \\frac{1}{n^2} =$",
           "options": {
             "A": "$\\frac{19}{6}$.",
             "B": "$\\frac{19}{12}$.",
@@ -593,10 +593,10 @@
           "type": "选择题",
           "content": "设函数 $ y = f(x) $ 在点 $ x = 0 $ 处连续，则下列说法错误的是",
           "options": {
-            "A": "若 $ \\lim_{x \\to 0} \\frac{f(x)}{x} = 1 $，则 $ f'(0) = 1 $.",
-            "B": "若 $ f(0) = 0, f'(0) = 1 $，则 $ \\lim_{x \\to 0} \\frac{f(x)}{x} = 1 $.",
-            "C": "若 $ \\lim_{x \\to 0} \\frac{f(x)}{x^2} = \\frac{1}{2} $，则 $ f''(0) = 1 $.",
-            "D": "若 $ f(0) = f'(0) = 0, f''(0) = 1 $，则 $ \\lim_{x \\to 0} \\frac{f(x)}{x^2} = \\frac{1}{2} $."
+            "A": "若 $ \\lim\\limits_{x \\to 0} \\frac{f(x)}{x} = 1 $，则 $ f'(0) = 1 $.",
+            "B": "若 $ f(0) = 0, f'(0) = 1 $，则 $ \\lim\\limits_{x \\to 0} \\frac{f(x)}{x} = 1 $.",
+            "C": "若 $ \\lim\\limits_{x \\to 0} \\frac{f(x)}{x^2} = \\frac{1}{2} $，则 $ f''(0) = 1 $.",
+            "D": "若 $ f(0) = f'(0) = 0, f''(0) = 1 $，则 $ \\lim\\limits_{x \\to 0} \\frac{f(x)}{x^2} = \\frac{1}{2} $."
           },
           "sub_questions": null,
           "page": 6,
@@ -815,7 +815,7 @@
           "id": "11",
           "qnum": 11,
           "type": "填空题",
-          "content": "设 $a_{n}=\\left[\\sum_{k=1}^{n}\\frac{1}{2(1+2+\\cdots+k)}\\right]^{n}$，则 $\\lim_{n\\to\\infty}a_{n}=$ ___.",
+          "content": "设 $a_{n}=\\left[\\sum_{k=1}^{n}\\frac{1}{2(1+2+\\cdots+k)}\\right]^{n}$，则 $\\lim\\limits_{n\\to\\infty}a_{n}=$ ___.",
           "options": null,
           "sub_questions": null,
           "page": 7,
@@ -951,7 +951,7 @@
           "content": "设曲线方程为 $y = \\mathrm{e}^{-2x} (x \\geqslant 0)$，由该曲线与 $x$ 轴，$y$ 轴，$x = \\lambda (\\lambda > 0)$ 所围成的平面区域 $D$ 绕 $x$ 轴旋转一周得一旋转体.",
           "options": null,
           "sub_questions": [
-            "求此旋转体的体积 $V(\\lambda)$，并求满足 $V(a) = \\frac{2}{3} \\lim_{\\lambda \\to +\\infty} V(\\lambda)$ 的 $a$；",
+            "求此旋转体的体积 $V(\\lambda)$，并求满足 $V(a) = \\frac{2}{3} \\lim\\limits_{\\lambda \\to +\\infty} V(\\lambda)$ 的 $a$；",
             "在该曲线上找一点，使过该点的切线与两个坐标轴所围平面图形面积最大，并求出该面积."
           ],
           "page": 8,
@@ -1008,7 +1008,7 @@
           "id": "21",
           "qnum": 21,
           "type": "计算题",
-          "content": "设函数 $f(x)$ 满足 $f(0)=1, f'(x)=\\frac{1}{\\mathrm{e}^{x}+\\left|f(x)\\right|}(x \\geqslant 0)$，且 $\\lim_{x \\to +\\infty} f(x)=A$，求证：$\\sqrt{2} \\leqslant A \\leqslant 1+\\ln 2$.",
+          "content": "设函数 $f(x)$ 满足 $f(0)=1, f'(x)=\\frac{1}{\\mathrm{e}^{x}+\\left|f(x)\\right|}(x \\geqslant 0)$，且 $\\lim\\limits_{x \\to +\\infty} f(x)=A$，求证：$\\sqrt{2} \\leqslant A \\leqslant 1+\\ln 2$.",
           "options": null,
           "sub_questions": null,
           "page": 8,
@@ -1055,7 +1055,7 @@
           "id": "1",
           "qnum": 1,
           "type": "选择题",
-          "content": "若 $f(x)$ 在 $x_0$ 处二阶可导，且 $\\lim_{x\\to x_0}\\frac{\\mathrm{d}}{\\mathrm{d}x}\\left[\\frac{f(x)-f(x_0)}{x-x_0}\\right]=2$，则 $f''(x_0)=$",
+          "content": "若 $f(x)$ 在 $x_0$ 处二阶可导，且 $\\lim\\limits_{x\\to x_0}\\frac{\\mathrm{d}}{\\mathrm{d}x}\\left[\\frac{f(x)-f(x_0)}{x-x_0}\\right]=2$，则 $f''(x_0)=$",
           "options": {
             "A": "$\\frac{1}{2}$.",
             "B": "1.",
@@ -1113,10 +1113,10 @@
           "type": "选择题",
           "content": "二元函数 $ f(x, y) $ 在点 $ (x_0, y_0) $ 处可微的一个充分条件是",
           "options": {
-            "A": "$ \\lim_{x \\to x_0} f_x'(x, y_0) = f_x'(x_0, y_0) $，且 $ \\lim_{y \\to y_0} f_y'(x_0, y) = f_y'(x_0, y_0) $.",
-            "B": "$ \\lim_{\\Delta x \\to 0} \\frac{f(x_0 + \\Delta x, y_0) - f(x_0, y_0)}{\\Delta x} = \\lim_{\\Delta y \\to 0} \\frac{f(x_0, y_0 + \\Delta y) - f(x_0, y_0)}{\\Delta y} = 0 $.",
-            "C": "$ \\lim_{x \\to x_0} \\frac{f(x, y_0) - f(x_0, y_0)}{x - x_0} = -1 $，且 $ \\lim_{y \\to y_0} \\frac{f(x_0, y) - f(x_0, y_0)}{y - y_0} = 1 $.",
-            "D": "$ \\lim_{(x, y) \\to (x_0, y_0)} \\frac{f(x, y) - f(x_0, y_0)}{(x - x_0)^2 + (y - y_0)^2} = 2 $."
+            "A": "$ \\lim\\limits_{x \\to x_0} f_x'(x, y_0) = f_x'(x_0, y_0) $，且 $ \\lim\\limits_{y \\to y_0} f_y'(x_0, y) = f_y'(x_0, y_0) $.",
+            "B": "$ \\lim\\limits_{\\Delta x \\to 0} \\frac{f(x_0 + \\Delta x, y_0) - f(x_0, y_0)}{\\Delta x} = \\lim\\limits_{\\Delta y \\to 0} \\frac{f(x_0, y_0 + \\Delta y) - f(x_0, y_0)}{\\Delta y} = 0 $.",
+            "C": "$ \\lim\\limits_{x \\to x_0} \\frac{f(x, y_0) - f(x_0, y_0)}{x - x_0} = -1 $，且 $ \\lim\\limits_{y \\to y_0} \\frac{f(x_0, y) - f(x_0, y_0)}{y - y_0} = 1 $.",
+            "D": "$ \\lim\\limits_{(x, y) \\to (x_0, y_0)} \\frac{f(x, y) - f(x_0, y_0)}{(x - x_0)^2 + (y - y_0)^2} = 2 $."
           },
           "sub_questions": null,
           "page": 10,
@@ -1716,7 +1716,7 @@
           "id": "6",
           "qnum": 6,
           "type": "选择题",
-          "content": "设 $ y(x) $ 是微分方程 $ xy' - y = x(y - 2x) $ 满足 $ \\lim_{x \\to 0} \\frac{y(x)}{x} = 0 $ 的解，则当 $ x \\to 0 $ 时，$ y(x) $",
+          "content": "设 $ y(x) $ 是微分方程 $ xy' - y = x(y - 2x) $ 满足 $ \\lim\\limits_{x \\to 0} \\frac{y(x)}{x} = 0 $ 的解，则当 $ x \\to 0 $ 时，$ y(x) $",
           "options": {
             "A": "与 $ x^2 $ 等价.",
             "B": "与 $ x^3 $ 等价.",
@@ -1856,7 +1856,7 @@
           "id": "11",
           "qnum": 11,
           "type": "填空题",
-          "content": "$\\lim_{x\\to 0}\\left[\\frac{1}{\\ln(1 + x)} -\\frac{\\ln(1 + \\sin x)}{x\\sin x}\\right] =$ ___.",
+          "content": "$\\lim\\limits_{x\\to 0}\\left[\\frac{1}{\\ln(1 + x)} -\\frac{\\ln(1 + \\sin x)}{x\\sin x}\\right] =$ ___.",
           "options": null,
           "sub_questions": null,
           "page": 15,
@@ -1894,7 +1894,7 @@
           "id": "13",
           "qnum": 13,
           "type": "填空题",
-          "content": "设连续函数 $z = f(x, y)$ 满足 $\\lim_{\\substack{x \\to 1 \\\\ y \\to 0}} \\frac{f(x, y) + 3x - y - 2}{(x - 1)^2 + y^2} = -5$，则 $\\mathrm{dz}\\big|_{(1,0)} =$ ___.",
+          "content": "设连续函数 $z = f(x, y)$ 满足 $\\lim\\limits_{\\substack{x \\to 1 \\\\ y \\to 0}} \\frac{f(x, y) + 3x - y - 2}{(x - 1)^2 + y^2} = -5$，则 $\\mathrm{dz}\\big|_{(1,0)} =$ ___.",
           "options": null,
           "sub_questions": null,
           "page": 15,

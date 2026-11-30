@@ -1248,7 +1248,7 @@
           "id": "53",
           "qnum": 53,
           "type": "填空题",
-          "content": "设$f(x)$是连续函数，且$\\lim_{x\\to\\infty} f(x) = \\frac{1}{e}$，若正数$a$满足$\\lim_{x\\to\\infty}(\\cos \\frac{a}{x})^{x^2} = \\lim_{x\\to\\infty} \\int_x^{x+1} f(t) dt$，则$a=\\_\\_\\_\\_.$",
+          "content": "设$f(x)$是连续函数，且$\\lim\\limits_{x\\to\\infty} f(x) = \\frac{1}{e}$，若正数$a$满足$\\lim\\limits_{x\\to\\infty}(\\cos \\frac{a}{x})^{x^2} = \\lim\\limits_{x\\to\\infty} \\int_x^{x+1} f(t) dt$，则$a=\\_\\_\\_\\_.$",
           "options": null,
           "sub_questions": null,
           "page": 10,
@@ -1542,8 +1542,8 @@
           "content": "设$0<x_{1}<\\pi, x_{n+1}=\\sin x_{n}.$",
           "options": null,
           "sub_questions": [
-            "$(I)$证明：$\\lim_{n\\to\\infty} x_{n}$存在，并求值$;$",
-            "$(II)$求$\\lim_{n\\to\\infty}\\left(\\dfrac{x_{n+1}}{x_n}\\right)^{\\frac{1}{x_n^2}}.$"
+            "$(I)$证明：$\\lim\\limits_{n\\to\\infty} x_{n}$存在，并求值$;$",
+            "$(II)$求$\\lim\\limits_{n\\to\\infty}\\left(\\dfrac{x_{n+1}}{x_n}\\right)^{\\frac{1}{x_n^2}}.$"
           ],
           "page": 12,
           "printed_page": null,
@@ -1579,9 +1579,9 @@
           "content": "求下列极限:",
           "options": null,
           "sub_questions": [
-            "$(I)$当$|x|<1$时，求$\\lim_{n\\to\\infty}(1+x)(1+x^{2})(1+x^{4})\\cdots(1+x^{2^n});$",
-            "$(II)$当$|x|\\neq0$时，求$\\lim_{n\\to\\infty}\\cos\\frac{x}{2}\\cos\\frac{x}{4}\\cdots\\cos\\frac{x}{2^n};$",
-            "$(III)\\lim_{x\\to\\frac{\\pi}{2}}\\dfrac{(1-\\sqrt{\\sin x})(1-\\sqrt[3]{\\sin x})\\cdots(1-\\sqrt[n]{\\sin x})}{(1-\\sin x)^{n-1}}.$"
+            "$(I)$当$|x|<1$时，求$\\lim\\limits_{n\\to\\infty}(1+x)(1+x^{2})(1+x^{4})\\cdots(1+x^{2^n});$",
+            "$(II)$当$|x|\\neq0$时，求$\\lim\\limits_{n\\to\\infty}\\cos\\frac{x}{2}\\cos\\frac{x}{4}\\cdots\\cos\\frac{x}{2^n};$",
+            "$(III)\\lim\\limits_{x\\to\\frac{\\pi}{2}}\\dfrac{(1-\\sqrt{\\sin x})(1-\\sqrt[3]{\\sin x})\\cdots(1-\\sqrt[n]{\\sin x})}{(1-\\sin x)^{n-1}}.$"
           ],
           "page": 12,
           "printed_page": null,
@@ -3444,7 +3444,7 @@
             "$(I)$当$0<x<\\pi$时$,$有$\\sin\\dfrac{x}{2}>\\dfrac{x}{\\pi};$",
             "$(II)$当$e<a<b$时$,$有$a^{b}>b^{a};$",
             "$(III)$当$x>0$时$,$有$(x^{2}-1)\\ln x\\geq(x-1)^{2};$",
-            "$(IV)$若$\\lim_{x\\to 0}\\dfrac{f(x)}{x}=1,$且$f''(x)>0,$有$f(x)\\geq x.$"
+            "$(IV)$若$\\lim\\limits_{x\\to 0}\\dfrac{f(x)}{x}=1,$且$f''(x)>0,$有$f(x)\\geq x.$"
           ],
           "page": 23,
           "printed_page": null,
@@ -4807,7 +4807,7 @@
           "id": "203",
           "qnum": 203,
           "type": "证明题",
-          "content": "设$f(x)$在$[0,1]$上二阶可导$,$且$\\lim_{x\\to 0^{+}}\\dfrac{f(x)}{x}=\\lim_{x\\to 1^{-}}\\dfrac{f(x)}{x-1}=1,$证明$:$",
+          "content": "设$f(x)$在$[0,1]$上二阶可导$,$且$\\lim\\limits_{x\\to 0^{+}}\\dfrac{f(x)}{x}=\\lim\\limits_{x\\to 1^{-}}\\dfrac{f(x)}{x-1}=1,$证明$:$",
           "options": null,
           "sub_questions": [
             "$(I)$至少存在一点$\\xi\\in(0,1),$使得$f(\\xi)=0;$",
@@ -5108,7 +5108,7 @@
           "id": "216",
           "qnum": 216,
           "type": "计算题",
-          "content": "设$f(x)$有二阶连续导数，$f(0)=f'(0)=0$，$f''(0)>0$，$u=u(x)$是曲线$y=f(x)$在点$(x,f(x))$处的切线在$x$轴上的截距，求$\\lim_{x\\to 0}\\frac{x}{u(x)}.$",
+          "content": "设$f(x)$有二阶连续导数，$f(0)=f'(0)=0$，$f''(0)>0$，$u=u(x)$是曲线$y=f(x)$在点$(x,f(x))$处的切线在$x$轴上的截距，求$\\lim\\limits_{x\\to 0}\\frac{x}{u(x)}.$",
           "options": null,
           "sub_questions": null,
           "page": 33,
@@ -5387,7 +5387,7 @@
           "id": "227",
           "qnum": 227,
           "type": "选择题",
-          "content": "求极限$\\lim_{n\\to\\infty} \\sum_{k=1}^{n} \\frac{k}{n^2} \\ln\\!\\left(1+\\frac{k}{n}\\right)$",
+          "content": "求极限$\\lim\\limits_{n\\to\\infty} \\sum_{k=1}^{n} \\frac{k}{n^2} \\ln\\!\\left(1+\\frac{k}{n}\\right)$",
           "options": {
             "A": "$\\frac{1}{2}$",
             "B": "$1$",
@@ -5549,7 +5549,7 @@
           "id": "233",
           "qnum": 233,
           "type": "选择题",
-          "content": "设$\\lim_{x\\to 0} \\frac{\\int_{\\sin x-ax}^{b} \\frac{1}{\\sqrt{1+t^2}}\\mathrm{d}t}{x^2}=c$，且$c\\neq 0$，则",
+          "content": "设$\\lim\\limits_{x\\to 0} \\frac{\\int_{\\sin x-ax}^{b} \\frac{1}{\\sqrt{1+t^2}}\\mathrm{d}t}{x^2}=c$，且$c\\neq 0$，则",
           "options": {
             "A": "$a=1, b=0, c=\\frac{1}{2}$",
             "B": "$a=0, b=1, c=\\frac{1}{2}$",
@@ -8161,7 +8161,7 @@
           "options": null,
           "sub_questions": [
             "$(I)$求$g(x)$的定义域与值域$;$",
-            "$(II)$求$\\lim_{n\\to\\infty}\\sum_{k=1}^{n}\\dfrac{k}{n}e^{\\frac{k}{n}}\\cdot\\dfrac{1}{n+g(\\frac{k}{n})}.$"
+            "$(II)$求$\\lim\\limits_{n\\to\\infty}\\sum_{k=1}^{n}\\dfrac{k}{n}e^{\\frac{k}{n}}\\cdot\\dfrac{1}{n+g(\\frac{k}{n})}.$"
           ],
           "page": 51,
           "printed_page": null,
@@ -8740,7 +8740,7 @@
           "options": null,
           "sub_questions": [
             "$(I)$求$a_n;$",
-            "$(II)$求极限$\\lim_{n\\to\\infty}\\sum_{k=1}^{n}\\dfrac{2k\\pi^2}{a_n}\\sin\\dfrac{k\\pi}{2n}.$"
+            "$(II)$求极限$\\lim\\limits_{n\\to\\infty}\\sum_{k=1}^{n}\\dfrac{2k\\pi^2}{a_n}\\sin\\dfrac{k\\pi}{2n}.$"
           ],
           "page": 55,
           "printed_page": null,
@@ -8903,7 +8903,7 @@
           "options": null,
           "sub_questions": [
             "$(I)$证明$:$当$x\\in(0,1)$时$,$有$x\\int_{0}^{1}f(t)\\mathrm{d}t<\\int_{0}^{x}f(t)\\mathrm{d}t<xf(0);$",
-            "$(II)$若$\\int_{0}^{1}f(t)\\mathrm{d}t\\geq 0,f(0)\\leq 1,x_0\\in(0,1),x_n=\\int_{0}^{x_{n-1}}f(t)\\mathrm{d}t(n=1,2,\\cdots).$证明$:\\lim_{n\\to\\infty}x_n$存在$,$并求其值."
+            "$(II)$若$\\int_{0}^{1}f(t)\\mathrm{d}t\\geq 0,f(0)\\leq 1,x_0\\in(0,1),x_n=\\int_{0}^{x_{n-1}}f(t)\\mathrm{d}t(n=1,2,\\cdots).$证明$:\\lim\\limits_{n\\to\\infty}x_n$存在$,$并求其值."
           ],
           "page": 56,
           "printed_page": null,
@@ -9418,7 +9418,7 @@
           "id": "397",
           "qnum": 397,
           "type": "填空题",
-          "content": "$\\lim_{\\substack{x\\to 3\\\\ y\\to 0}}\\frac{\\ln(x+e^{y})}{\\sqrt{x^{2}+y^{2}}}=\\_\\_\\_\\_\\_.$",
+          "content": "$\\lim\\limits_{\\substack{x\\to 3\\\\ y\\to 0}}\\frac{\\ln(x+e^{y})}{\\sqrt{x^{2}+y^{2}}}=\\_\\_\\_\\_\\_.$",
           "options": null,
           "sub_questions": null,
           "page": 60,
@@ -9440,7 +9440,7 @@
           "id": "398",
           "qnum": 398,
           "type": "填空题",
-          "content": "$\\lim_{\\substack{x\\to\\infty\\\\ y\\to\\infty}}\\frac{x+y}{x^{2}-xy+y^{2}}=\\_\\_\\_\\_\\_.$",
+          "content": "$\\lim\\limits_{\\substack{x\\to\\infty\\\\ y\\to\\infty}}\\frac{x+y}{x^{2}-xy+y^{2}}=\\_\\_\\_\\_\\_.$",
           "options": null,
           "sub_questions": null,
           "page": 60,
@@ -9462,7 +9462,7 @@
           "id": "399",
           "qnum": 399,
           "type": "填空题",
-          "content": "$\\lim_{\\substack{x\\to\\infty\\\\ y\\to 0}}\\left(1-\\frac{1}{2x}\\right)^{\\frac{x^{2}}{x+y}}=\\_\\_\\_\\_\\_.$",
+          "content": "$\\lim\\limits_{\\substack{x\\to\\infty\\\\ y\\to 0}}\\left(1-\\frac{1}{2x}\\right)^{\\frac{x^{2}}{x+y}}=\\_\\_\\_\\_\\_.$",
           "options": null,
           "sub_questions": null,
           "page": 60,
@@ -10700,7 +10700,7 @@
           "options": null,
           "sub_questions": [
             "$(I)$ 求 $\\mathrm{d}g(x,y)\\Big|_{(1,1)}$；",
-            "$(II)$ 计算 $\\displaystyle\\lim_{t\\to 0}\\dfrac{g(1+\\sin t, 1) - g(1, 1-\\tan t)}{t}.$"
+            "$(II)$ 计算 $\\displaystyle\\lim\\limits_{t\\to 0}\\dfrac{g(1+\\sin t, 1) - g(1, 1-\\tan t)}{t}.$"
           ],
           "page": 67,
           "printed_page": null,
@@ -11630,7 +11630,7 @@
           "id": "500",
           "qnum": 500,
           "type": "选择题",
-          "content": "$\\lim_{n\\to\\infty}\\sum_{i=1}^{n}\\sum_{j=1}^{n}\\frac{1}{(1+\\frac{i}{n})(n^{2}+j^{2})}=()$",
+          "content": "$\\lim\\limits_{n\\to\\infty}\\sum_{i=1}^{n}\\sum_{j=1}^{n}\\frac{1}{(1+\\frac{i}{n})(n^{2}+j^{2})}=()$",
           "options": {
             "A": "$\\frac{\\pi}{4}\\ln 2$",
             "B": "$\\frac{\\pi}{8}\\ln 2$",
@@ -12858,7 +12858,7 @@
           "options": null,
           "sub_questions": [
             "$(I)$求$y(x);$",
-            "$(II)$若$\\lim_{x\\to+\\infty}\\dfrac{y(x)}{x}$存在$,$求曲线$y=y(x)$的斜渐近线方程."
+            "$(II)$若$\\lim\\limits_{x\\to+\\infty}\\dfrac{y(x)}{x}$存在$,$求曲线$y=y(x)$的斜渐近线方程."
           ],
           "page": 82,
           "printed_page": null,
@@ -13386,7 +13386,7 @@
           "options": null,
           "sub_questions": [
             "$(I)$利用变换$t=e^{-x}$将微分方程化为$y$关于$t$的方程$,$并求原方程的通解$y(x);$",
-            "$(II)$若$(I)$中的$y(x)$满足$\\lim_{x\\to+\\infty}y(x)=1,y(0)=1,$求$y(x).$"
+            "$(II)$若$(I)$中的$y(x)$满足$\\lim\\limits_{x\\to+\\infty}y(x)=1,y(0)=1,$求$y(x).$"
           ],
           "page": 84,
           "printed_page": null,
@@ -13577,8 +13577,8 @@
           "content": "设$f(x)$满足$e^{x}f(x)[f'(x)-1]=x-1 (x\\geq0)$，$f(0)=0$，数列${a_{n}}$满足$a_{1}=1, a_{n+1}=f(a_{n}) (n=1,2,⋯).$",
           "options": null,
           "sub_questions": [
-            "$(I)$证明$:\\lim_{n\\to\\infty}a_n$存在$,$并求其值$;$",
-            "$(II)$求$\\lim_{n\\to\\infty}\\dfrac{a_{n+1}}{a_n^2}.$"
+            "$(I)$证明$:\\lim\\limits_{n\\to\\infty}a_n$存在$,$并求其值$;$",
+            "$(II)$求$\\lim\\limits_{n\\to\\infty}\\dfrac{a_{n+1}}{a_n^2}.$"
           ],
           "page": 86,
           "printed_page": null,
@@ -13632,7 +13632,7 @@
           "options": null,
           "sub_questions": [
             "$(I)$求$f(x);$",
-            "$(II)$记$S_n$为曲线$y=f(x)$与$x$轴之间的无界区域的面积$,$求$\\lim_{n\\to\\infty}\\left(\\dfrac{S_n}{S_{n-1}}\\right)^n.$"
+            "$(II)$记$S_n$为曲线$y=f(x)$与$x$轴之间的无界区域的面积$,$求$\\lim\\limits_{n\\to\\infty}\\left(\\dfrac{S_n}{S_{n-1}}\\right)^n.$"
           ],
           "page": 86,
           "printed_page": null,
@@ -13754,7 +13754,7 @@
           "content": "证明下列各题：",
           "options": null,
           "sub_questions": [
-            "$(I)$设$a(t)$在$[0,+\\infty)$上是非负连续函数$,$证明$:$当且仅当$\\int_{0}^{+\\infty}a(t)\\mathrm{d}t$发散时$,$微分方程$\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}+a(t)x=0$的每一个解$x(t)$满足$\\lim_{t\\to+\\infty}x(t)=0;$",
+            "$(I)$设$a(t)$在$[0,+\\infty)$上是非负连续函数$,$证明$:$当且仅当$\\int_{0}^{+\\infty}a(t)\\mathrm{d}t$发散时$,$微分方程$\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}+a(t)x=0$的每一个解$x(t)$满足$\\lim\\limits_{t\\to+\\infty}x(t)=0;$",
             "$(II)$设$a>0,f(t)$在$[0,+\\infty)$上连续有界$,$证明$:$方程$\\dfrac{\\mathrm{d}x}{\\mathrm{d}t}+ax=f(t)(t\\geq0)$的所有解在$[0,+\\infty)$上有界."
           ],
           "page": 87,
@@ -13937,7 +13937,7 @@
           "options": null,
           "sub_questions": [
             "$(I)$求$f(t);$",
-            "$(II)$求$\\lim_{t\\to0^{+}}[f(t)]^{\\frac{1}{t^2}}.$"
+            "$(II)$求$\\lim\\limits_{t\\to0^{+}}[f(t)]^{\\frac{1}{t^2}}.$"
           ],
           "page": 88,
           "printed_page": null,
