@@ -9316,7 +9316,7 @@
             "A": "$ g(0) = 1, g'(0) = \\frac{3}{2} \\mathrm{e} $.",
             "B": "$ g(0) = 1, g'(0) = \\frac{2}{3 \\mathrm{e}} $.",
             "C": "$ g(1) = 0, g'(1) = \\frac{3}{2} \\mathrm{e} $.",
-            "D": "$ g(1) = 0, g'(1) = \\frac{2}{3 \\mathrm{e}} $.\n\n## 启航教育"
+            "D": "$ g(1) = 0, g'(1) = \\frac{2}{3 \\mathrm{e}} $."
           },
           "sub_questions": null,
           "page": 4,
@@ -9620,7 +9620,7 @@
           "id": "18",
           "qnum": 18,
           "type": "计算题",
-          "content": "已知函数 $ g(x) $ 连续. 设 $ f(x) = \\int_{0}^{x^2} g(xt) \\, dt $，求 $ f'(x) $ 的表达式，并判断 $ f'(x) $ 在 $ x = 0 $ 处的连续性.\n\n## 启航教育",
+          "content": "已知函数 $ g(x) $ 连续. 设 $ f(x) = \\int_{0}^{x^2} g(xt) \\, dt $，求 $ f'(x) $ 的表达式，并判断 $ f'(x) $ 在 $ x = 0 $ 处的连续性.",
           "options": null,
           "sub_questions": null,
           "page": 11,

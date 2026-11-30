@@ -273,6 +273,17 @@ REPAIRS = {
         }
     },
     "历年真题": {
+        "历年真题-2026-6": {
+            "options": {
+                "A": "$ g(0) = 1, g'(0) = \\frac{3}{2} \\mathrm{e} $.",
+                "B": "$ g(0) = 1, g'(0) = \\frac{2}{3 \\mathrm{e}} $.",
+                "C": "$ g(1) = 0, g'(1) = \\frac{3}{2} \\mathrm{e} $.",
+                "D": "$ g(1) = 0, g'(1) = \\frac{2}{3 \\mathrm{e}} $.",
+            }
+        },
+        "历年真题-2026-18": {
+            "content": "已知函数 $ g(x) $ 连续. 设 $ f(x) = \\int_{0}^{x^2} g(xt) \\, dt $，求 $ f'(x) $ 的表达式，并判断 $ f'(x) $ 在 $ x = 0 $ 处的连续性."
+        },
         # OCR 把答案册整段（(1) 证明 + 孤立的 (2)）拼进了题干；答案本身已由 answer_ref 裁图提供。
         "历年真题-2026-22": {
             "content": "已知向量组 $\\alpha_{1} = \\left( \\begin{array}{l} 1 \\\\ 0 \\\\ -1 \\\\ -1 \\end{array} \\right)$，$\\alpha_{2} = \\left( \\begin{array}{l} 1 \\\\ -1 \\\\ 0 \\\\ -2 \\end{array} \\right)$，$\\alpha_{3} = \\left( \\begin{array}{l} 0 \\\\ -1 \\\\ 1 \\\\ -1 \\end{array} \\right)$，$\\alpha_{4} = \\left( \\begin{array}{l} 0 \\\\ 1 \\\\ -1 \\\\ 1 \\end{array} \\right)$，记\n\n$$\\boldsymbol{A} = \\left(\\alpha_{1}, \\alpha_{2}, \\alpha_{3}, \\alpha_{4}\\right), \\quad \\boldsymbol{G} = \\left(\\alpha_{1}, \\alpha_{2}\\right).$$\n\n(1) 证明：$\\alpha_{1}, \\alpha_{2}$ 是 $\\alpha_{1}, \\alpha_{2}, \\alpha_{3}, \\alpha_{4}$ 的极大线性无关组；\n\n(2) 求矩阵 $H$ 使得 $A = GH$，并求 $A^{10}$。"

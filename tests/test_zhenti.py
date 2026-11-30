@@ -33,6 +33,7 @@ def test_zhenti_structure():
         assert [q["page"] for q in questions] == sorted(q["page"] for q in questions)
         for q in questions:
             assert q["uid"] not in uids
+            assert "## 启航教育" not in json.dumps(q, ensure_ascii=False)
             uids.add(q["uid"])
             assert q["chapter"] == chapter["name"]
             if q["qnum"] in ISOLATED.get(year, set()):
