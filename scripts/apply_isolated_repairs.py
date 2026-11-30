@@ -272,6 +272,12 @@ REPAIRS = {
             "options": {"A": "$r(A)=n$", "B": "$r(B)=n$", "C": "$r(A)+r(B)<n$", "D": "$r(A)+r(B)=n$"}
         }
     },
+    "历年真题": {
+        # OCR 把答案册整段（(1) 证明 + 孤立的 (2)）拼进了题干；答案本身已由 answer_ref 裁图提供。
+        "历年真题-2026-22": {
+            "content": "已知向量组 $\\alpha_{1} = \\left( \\begin{array}{l} 1 \\\\ 0 \\\\ -1 \\\\ -1 \\end{array} \\right)$，$\\alpha_{2} = \\left( \\begin{array}{l} 1 \\\\ -1 \\\\ 0 \\\\ -2 \\end{array} \\right)$，$\\alpha_{3} = \\left( \\begin{array}{l} 0 \\\\ -1 \\\\ 1 \\\\ -1 \\end{array} \\right)$，$\\alpha_{4} = \\left( \\begin{array}{l} 0 \\\\ 1 \\\\ -1 \\\\ 1 \\end{array} \\right)$，记\n\n$$\\boldsymbol{A} = \\left(\\alpha_{1}, \\alpha_{2}, \\alpha_{3}, \\alpha_{4}\\right), \\quad \\boldsymbol{G} = \\left(\\alpha_{1}, \\alpha_{2}\\right).$$\n\n(1) 证明：$\\alpha_{1}, \\alpha_{2}$ 是 $\\alpha_{1}, \\alpha_{2}, \\alpha_{3}, \\alpha_{4}$ 的极大线性无关组；\n\n(2) 求矩阵 $H$ 使得 $A = GH$，并求 $A^{10}$。"
+        }
+    },
 }
 
 # (页码, 文件名, 裁剪矩形 x0,y0,x1,y1)；矩形在 create_missing_crops 内转 fitz.Rect，避免顶层依赖 fitz
