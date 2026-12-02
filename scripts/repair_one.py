@@ -34,7 +34,7 @@ def book_key(book_name: str) -> str:
     raise SystemExit(f"未知题库: {book_name}（可选: {', '.join(cfg['name'] for cfg in BANK_CONFIG.values())}）")
 
 
-def sync_ledger_hash(book_name: str, uid: str) -> str:
+def sync_ledger_hash(book_name: str, uid: str) -> str | None:
     data = json.loads((ROOT / book_name / "questions.json").read_text(encoding="utf-8"))
     question = next(
         (q for ch in data.get("chapters", []) for q in ch.get("questions", []) if q.get("uid") == uid),
@@ -45,8 +45,13 @@ def sync_ledger_hash(book_name: str, uid: str) -> str:
     new_hash = question_content_hash(question)
 
     ledger = json.loads(LEDGER_PATH.read_text(encoding="utf-8"))
-    entry = ledger.get("entries", {}).get(uid)
+    entries = ledger.get("entries", {})
+    entry = entries.get(uid)
     if entry is None:
+        # 台账只覆盖 660/880/1000/大学深埋；整书不在台账时跳过而非报错
+        if not any(k.startswith(uid.split("-")[0] + "-") for k in entries):
+            print(f"quality-ledger.json 未覆盖 {book_name}，跳过台账哈希更新")
+            return None
         raise SystemExit(f"quality-ledger.json 找不到 UID: {uid}")
     entry["content_hash"] = new_hash
     entry["last_reviewed"] = datetime.now(timezone.utc).isoformat()
@@ -110,7 +115,8 @@ def main() -> int:
 
     print("── 4/4 更新台账哈希 ──")
     new_hash = sync_ledger_hash(args.book, args.uid)
-    print(f"quality-ledger.json 已更新 {args.uid} content_hash = {new_hash[:16]}…")
+    if new_hash:
+        print(f"quality-ledger.json 已更新 {args.uid} content_hash = {new_hash[:16]}…")
 
     print_sync_checklist(args.book)
     return 0

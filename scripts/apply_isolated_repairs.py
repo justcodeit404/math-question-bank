@@ -272,6 +272,12 @@ REPAIRS = {
             "options": {"A": "$r(A)=n$", "B": "$r(B)=n$", "C": "$r(A)+r(B)<n$", "D": "$r(A)+r(B)=n$"}
         }
     },
+    "张宇四套卷": {
+        # 原书 page_007 印的是「其中 Λ = (diag λ_i)」，OCR 把 Λ 误识为 A。
+        "张宇四套卷-第二套-8": {
+            "content": "设 $A$ 为 $n$ 阶置换符号矩阵，即 $A$ 的每一行、每一列恰有一个非零元 $\\varepsilon_{ij}(i,j=1,2,\\cdots,n)$，$\\varepsilon_{ij}$ 为 1 或 -1，且 $A = \\Lambda P$，其中 $\\Lambda = \\begin{pmatrix} \\lambda_1 & & \\\\ & \\ddots & \\\\ & & \\lambda_n \\end{pmatrix}$，$\\lambda_i = \\pm 1$，$P$ 为 $n$ 阶置换矩阵，即令 $A$ 中的非零元均为 1 得到 $P$。记 $A^*$ 是 $A$ 的伴随矩阵，则"
+        },
+    },
     "历年真题": {
         "历年真题-2026-6": {
             "options": {

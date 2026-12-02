@@ -731,7 +731,7 @@
           "id": "8",
           "qnum": 8,
           "type": "选择题",
-          "content": "设 $A$ 为 $n$ 阶置换符号矩阵，即 $A$ 的每一行、每一列恰有一个非零元 $\\varepsilon_{ij}(i,j=1,2,\\cdots,n)$，$\\varepsilon_{ij}$ 为 1 或 -1，且 $A = \\Lambda P$，其中 $A = \\begin{pmatrix} \\lambda_1 & & \\\\ & \\ddots & \\\\ & & \\lambda_n \\end{pmatrix}$，$\\lambda_i = \\pm 1$，$P$ 为 $n$ 阶置换矩阵，即令 $A$ 中的非零元均为 1 得到 $P$。记 $A^*$ 是 $A$ 的伴随矩阵，则",
+          "content": "设 $A$ 为 $n$ 阶置换符号矩阵，即 $A$ 的每一行、每一列恰有一个非零元 $\\varepsilon_{ij}(i,j=1,2,\\cdots,n)$，$\\varepsilon_{ij}$ 为 1 或 -1，且 $A = \\Lambda P$，其中 $\\Lambda = \\begin{pmatrix} \\lambda_1 & & \\\\ & \\ddots & \\\\ & & \\lambda_n \\end{pmatrix}$，$\\lambda_i = \\pm 1$，$P$ 为 $n$ 阶置换矩阵，即令 $A$ 中的非零元均为 1 得到 $P$。记 $A^*$ 是 $A$ 的伴随矩阵，则",
           "options": {
             "A": "$A^*$ 是置换符号矩阵。",
             "B": "$A^{-1}$ 不是置换符号矩阵。",
