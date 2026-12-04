@@ -1637,7 +1637,7 @@
             "A": "$ F(x) = \\begin{cases} \\sqrt{3} \\arctan \\frac{x}{\\sqrt{3}} + 1, & x \\leqslant 0, \\\\ (1 - x)\\mathrm{e}^x, & x > 0. \\end{cases} $",
             "B": "$ F(x) = \\begin{cases} \\sqrt{3} \\arctan \\frac{x}{\\sqrt{3}}, & x \\leqslant 0, \\\\ (3 - 2x)\\mathrm{e}^x, & x > 0. \\end{cases} $",
             "C": "$ F(x) = \\begin{cases} \\frac{\\sqrt{3}}{3} \\arctan \\sqrt{3} x, & x \\leqslant 0, \\\\ (1 - x)\\mathrm{e}^x, & x > 0. \\end{cases} $",
-            "D": "$ F(x) = \\begin{cases} \\frac{\\sqrt{3}}{3} \\arctan \\sqrt{3} x + 3, & x \\leqslant 0, \\\\ (3 - 2x)\\mathrm{e}^x, & x > 0. $"
+            "D": "$ F(x) = \\begin{cases} \\frac{\\sqrt{3}}{3} \\arctan \\sqrt{3} x + 3, & x \\leqslant 0, \\\\ (3 - 2x)\\mathrm{e}^x, & x > 0. \\end{cases} $"
           },
           "sub_questions": null,
           "page": 14,

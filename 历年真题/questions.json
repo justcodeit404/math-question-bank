@@ -7534,7 +7534,7 @@
             "A": "$ F(x) = \\begin{cases} \\ln \\left( \\sqrt{1 + x^2} - x \\right), & x \\leqslant 0 \\\\ (x + 1)\\cos x - \\sin x, & x > 0 \\end{cases} $",
             "B": "$ F(x) = \\begin{cases} \\ln \\left( \\sqrt{1 + x^2} - x \\right) + 1, & x \\leqslant 0 \\\\ (x + 1)\\cos x - \\sin x, & x > 0 \\end{cases} $",
             "C": "$ F(x) = \\begin{cases} \\ln \\left( \\sqrt{1 + x^2} + x \\right), & x \\leqslant 0 \\\\ (x + 1)\\sin x + \\cos x, & x > 0 \\end{cases} $",
-            "D": "$ F(x) = \\begin{cases} \\ln \\left( \\sqrt{1 + x^2} + x \\right) + 1, & x \\leqslant 0 \\\\ (x + 1)\\sin x + \\cos x, & x > 0 $"
+            "D": "$ F(x) = \\begin{cases} \\ln \\left( \\sqrt{1 + x^2} + x \\right) + 1, & x \\leqslant 0 \\\\ (x + 1)\\sin x + \\cos x, & x > 0 \\end{cases} $"
           },
           "sub_questions": null,
           "page": 1,

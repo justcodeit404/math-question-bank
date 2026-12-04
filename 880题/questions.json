@@ -5843,7 +5843,7 @@
           "id": "245",
           "qnum": 245,
           "type": "填空题",
-          "content": "设$f(x)$可导$,对任意$x,y,$有$f(x+y)=\\int_{x}^{x+y}\\dfrac{t(t^2+1)}{f(t)}\\mathrm{d}t+f(x),$且$f(1)=\\sqrt{2},$则$f(x)=$______.",
+          "content": "设$f(x)$可导，对任意$x,y,$有$f(x+y)=\\int_{x}^{x+y}\\dfrac{t(t^2+1)}{f(t)}\\mathrm{d}t+f(x),$且$f(1)=\\sqrt{2},$则$f(x)=$______.",
           "options": null,
           "sub_questions": null,
           "page": 38,

@@ -1,17 +1,16 @@
 {
   "schema_version": 1,
-  "source_sha256": "dc2b1543d7e9ba497e6d0b4b4aa96a6b9f2643a55e0f89b1ffa4fc1a921ba16d",
+  "source_sha256": "c2a64ed9e981f83cea7634b2db9964dae8620c01245d14d60cb4684462476db3",
   "source_uids": [
     "880-165",
-    "880-245",
     "880-81",
     "880-93"
   ],
   "summary": {
     "total_questions": 927,
-    "verified": 923,
-    "held": 4,
-    "verification_rate": 0.995685,
+    "verified": 924,
+    "held": 3,
+    "verification_rate": 0.996764,
     "global_issues": 0
   }
 }
