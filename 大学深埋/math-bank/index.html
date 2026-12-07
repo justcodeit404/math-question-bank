@@ -3164,6 +3164,8 @@ function init() {
   heldQuestionCount = collected.held;
 
   loadMarks();
+  loadAutoSyncQueue();
+  if (_autoSyncQueue.length) setTimeout(flushAutoSyncQueue, 800);
   // 平台「去刷题」深链：?chapter=基础·函数极限与连续 直接选中对应章
   try {
     const chParam = new URLSearchParams(location.search).get('chapter');
@@ -5252,7 +5254,25 @@ let _autoSyncTimer = null;
 let _autoSyncInFlight = false;
 let _autoSyncRetryCount = 0;
 let _suppressAutoSync = false; // 平台→本地拉取回填时不反向推回
+let _pullInFlight = false;
+const AUTO_SYNC_KEY = 'mathbank_sync_queue_' + (bank.title || document.title || 'default');
 const AUTO_SYNC_RETRY_DELAYS = [1500, 5000, 15000, 30000];
+
+// 队列落盘：刷新/断网不丢标记；下次打开先补推再拉取
+function loadAutoSyncQueue() {
+  try {
+    const raw = localStorage.getItem(AUTO_SYNC_KEY);
+    const items = raw ? JSON.parse(raw) : [];
+    if (!Array.isArray(items)) return;
+    items.forEach(it => {
+      if (it && it.uid && it.mark) _autoSyncQueue.push({ uid: it.uid, mark: it.mark });
+    });
+  } catch (e) {}
+}
+
+function saveAutoSyncQueue() {
+  try { localStorage.setItem(AUTO_SYNC_KEY, JSON.stringify(_autoSyncQueue)); } catch (e) {}
+}
 
 function queueAutoSync(uid) {
   if (!isPlatformServed || _suppressAutoSync || !uid) return;
@@ -5262,6 +5282,7 @@ function queueAutoSync(uid) {
   const idx = _autoSyncQueue.findIndex(x => x.uid === uid);
   const item = { uid: uid, mark: mark };
   if (idx >= 0) _autoSyncQueue[idx] = item; else _autoSyncQueue.push(item);
+  saveAutoSyncQueue();
   _autoSyncRetryCount = 0;
   clearTimeout(_autoSyncTimer);
   _autoSyncTimer = setTimeout(flushAutoSyncQueue, 300);
@@ -5290,6 +5311,7 @@ async function flushAutoSyncQueue() {
     _autoSyncTimer = setTimeout(flushAutoSyncQueue, AUTO_SYNC_RETRY_DELAYS[i]);
   }
   _autoSyncInFlight = false;
+  saveAutoSyncQueue();
   if (_autoSyncQueue.length && !_autoSyncTimer) _autoSyncTimer = setTimeout(flushAutoSyncQueue, 300);
 }
 
@@ -5327,6 +5349,16 @@ function platformMarkToMath(mark) {
  * mode: fill | overwrite | prefer_weaker
  */
 async function pullMasteryFromPlatform(opts) {
+  if (_pullInFlight) return { applied: 0, skipped: 0 };
+  _pullInFlight = true;
+  try {
+    return await pullMasteryOnce(opts);
+  } finally {
+    _pullInFlight = false;
+  }
+}
+
+async function pullMasteryOnce(opts) {
   opts = opts || {};
   if (!isPlatformServed) {
     if (!opts.silent) showSyncToast('请从平台 /banks/math/ 打开后再拉取', 'error');
@@ -5342,6 +5374,9 @@ async function pullMasteryFromPlatform(opts) {
     return { applied: 0, skipped: 0 };
   }
   if (!opts.silent) showSyncToast('正在从平台拉取熟练度…', 'info');
+  // 先补推未落地的本地标记，拉取结果才会包含它们
+  if (_autoSyncQueue.length) await flushAutoSyncQueue();
+  const pendingAtStart = new Map(_autoSyncQueue.map(x => [x.uid, x.mark]));
 
   const out = await ViewerPlatformSync.pullMasteryFromPlatform(bank, { scheme: 'math' });
   if (!out.ok) {
@@ -5358,7 +5393,7 @@ async function pullMasteryFromPlatform(opts) {
     return { applied: 0, skipped: 0 };
   }
 
-  const mode = opts.mode || 'prefer_weaker';
+  const mode = opts.mode || 'overwrite';
   const localMap = {};
   Object.keys(questionMarks || {}).forEach(uid => {
     localMap[uid] = questionMarks[uid];
@@ -5366,6 +5401,11 @@ async function pullMasteryFromPlatform(opts) {
   const merged = ViewerPlatformSync.mergeMasteryMarks
     ? ViewerPlatformSync.mergeMasteryMarks(localMap, items, mode)
     : { applied: 0, skipped: 0, map: localMap };
+  // 未推送成功的本地标记优先，不被平台旧值覆盖
+  if (merged.map) {
+    pendingAtStart.forEach((mark, uid) => { merged.map[uid] = mark; });
+    _autoSyncQueue.forEach(x => { merged.map[x.uid] = x.mark; });
+  }
 
   // 只写入本册存在的 uid
   const known = new Set((allQuestions || []).map(q => q.uid).filter(Boolean));
@@ -5409,14 +5449,8 @@ async function pullMasteryFromPlatform(opts) {
 
 async function maybeAutoPullFromPlatform() {
   if (!isPlatformServed) return;
-  let pulled = false;
   try {
-    pulled = sessionStorage.getItem('mathbank_pull_' + (BANK_KEY || 'x')) === '1';
-  } catch (e) {}
-  if (pulled) return;
-  try {
-    await pullMasteryFromPlatform({ silent: true, mode: 'prefer_weaker' });
-    sessionStorage.setItem('mathbank_pull_' + (BANK_KEY || 'x'), '1');
+    await pullMasteryFromPlatform({ silent: true, mode: 'overwrite' });
   } catch (e) {}
 }
 
@@ -5596,7 +5630,7 @@ function setupSyncEvents() {
           showSyncToast('请从平台 /banks/math/ 打开后再拉取', 'error');
           return;
         }
-        pullMasteryFromPlatform({ silent: false, mode: 'prefer_weaker' });
+        pullMasteryFromPlatform({ silent: false, mode: 'overwrite' });
       }
     });
   });
@@ -5615,6 +5649,13 @@ function setupSyncEvents() {
 
   // 打开题库时静默从平台拉熟练度
   maybeAutoPullFromPlatform();
+  // 切回标签页/窗口时再拉一次，另一端答完题后不必手动刷新
+  window.addEventListener('focus', () => {
+    if (isPlatformServed) pullMasteryFromPlatform({ silent: true, mode: 'overwrite' });
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && isPlatformServed) pullMasteryFromPlatform({ silent: true, mode: 'overwrite' });
+  });
   setTimeout(flushLocalTextNotes, 900);
 }
 
