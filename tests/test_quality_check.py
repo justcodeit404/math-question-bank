@@ -40,6 +40,15 @@ def test_safe_subscript_fix_is_exact_and_idempotent():
     assert _fix_malformed_subscript(fixed) == fixed
 
 
+def test_ocr_degenerate_patterns_are_flagged():
+    assert "diag_matrix_latin" in codes(r"求可逆矩阵 $P$ 与对角矩阵 A，使得 $P^{-1}AP = A$")
+    assert "diag_matrix_latin" in codes(r"$A$ 与 $B$ 均与对角矩阵 $A$ 相似")
+    assert "power_one_letter" in codes(r"使 $P^{1}AP$ 为对角矩阵")
+    # 规范的 \Lambda 写法与正常上标不误报
+    assert "diag_matrix_latin" not in codes(r"求对角矩阵 $\Lambda$，使 $Q^{\mathrm{T}}AQ=\Lambda$")
+    assert "power_one_letter" not in codes(r"$f(x)=x^2+1$ 在 $x=1$ 处连续")
+
+
 def test_question_shape_checks_choice_and_fill_blank():
     choice_codes = {issue[0] for issue in check_question({"type": "选择题", "options": []})}
     assert {"options_type", "missing_options"} <= choice_codes

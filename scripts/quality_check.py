@@ -191,6 +191,16 @@ def _check_relation_at_group_start(text):
     return False
 
 
+def _check_diag_matrix_latin(text):
+    """「对角矩阵」后紧跟拉丁字母：希腊字母 Λ 常被 OCR 误识为 A。"""
+    return bool(re.search(r'对角矩阵\s*[$]?\s*[A-Z]', text))
+
+
+def _check_power_one_letter(text):
+    """字母上标为 1 且紧跟字母：P^{-1} 的负号常被 OCR 丢掉。"""
+    return bool(re.search(r'[A-Za-z]\^\{?1\}?[A-Za-z]', text))
+
+
 def _check_chinese_in_math(text):
     """检查数学段内是否混入中文字符（通常是 $ 未闭合导致）。"""
     chinese = re.compile(r'[\u4e00-\u9fff]')
@@ -238,6 +248,10 @@ def check_text(text):
         issues.append(('chinese_punct_in_math', 'critical', '数学段内混入中文标点', None))
     if _check_relation_at_group_start(text):
         issues.append(('relation_at_start', 'critical', '分组/分式以关系运算符开头', None))
+    if _check_diag_matrix_latin(text):
+        issues.append(('diag_matrix_latin', 'warning', '对角矩阵后紧跟拉丁字母，疑似 Λ 被 OCR 误识', None))
+    if _check_power_one_letter(text):
+        issues.append(('power_one_letter', 'warning', '字母上标 1 后紧跟字母，疑似上标负号丢失', None))
     return issues
 
 
